@@ -1,0 +1,13 @@
+#ifndef __EXPEND_PIX_H
+#define __EXPEND_PIX_H
+#include "sys.h"
+
+//////////////////////////////////////////////////////////////////////////////////	 
+
+//STM32F407开发板
+//动态插值算法   
+						  
+////////////////////////////////////////////////////////////////////////////////// 	
+
+void bilinearInterpolation(float* originalImage, int width, int height, float* enlargedImage, int newWidth, int newHeight);			    
+#endif
